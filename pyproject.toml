@@ -1,0 +1,23 @@
+[project]
+name = "homework-6"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Ido Nesher", email = "ido.nesher@s.afeka.ac.il" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "jupyter>=1.1.1",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pyside6>=6.12.1",
+    "sympy>=1.14.0",
+]
+
+[project.scripts]
+homework-6 = "homework_6:main"
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
